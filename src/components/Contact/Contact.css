@@ -37,7 +37,7 @@
   font-weight: 800;
   color: var(--color-charcoal); 
   padding: 1rem;
-  font-family: 'adobe-caslon-w01-smbd, serif';
+  font-family: var(--font-display);
   border: 3px solid var(--color-white);
   border-radius: 8px;
   background-color: var(--color-white);

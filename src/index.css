@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap');
 
 :root {
   --color-cream: #f8f5f0;
@@ -15,8 +15,8 @@
   --color-silver: #ccc;
   --color-blue: #4dabf7;
   
-  --font-display: 'Cormorant Garamond', Georgia, serif;
-  --font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Cormorant Garamond', 'Songti SC', 'Noto Serif CJK SC', Georgia, serif;
+  --font-body: 'DM Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
   
   --transition: all 0.3s ease;
 }
@@ -30,6 +30,7 @@
 html {
   font-size: 16px;
   scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
 }
 
 body {
@@ -57,8 +58,11 @@ a {
   text-decoration: none;
 }
 
-button {
+button, input, select, textarea {
   font-family: var(--font-body);
+}
+
+button {
   cursor: pointer;
 }
 

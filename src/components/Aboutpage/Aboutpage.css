@@ -1,103 +1,161 @@
 .aboutpage {
-  position: relative;
-  padding: 0.5rem 0;
-  overflow: hidden;
-  min-height: 120vh;
+  padding-top: 120px;
 }
 
-.aboutpage .container {
-  position: relative;
-  z-index: 10;
-  max-width: 100%;
-  margin: 0 auto;
-  padding: 0 2rem;
-}
-
-.aboutpage-grid {
+.aboutpage-hero {
   display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: auto auto;
-  gap: 4rem;
-  align-items: center;
-  margin-bottom: 2rem;
-  justify-items: center;
+  grid-template-columns: 1fr 1fr;
+  min-height: 520px;
+  background: var(--color-cream);
 }
 
-.aboutpage-label-container {
-  position: relative;
-  width: 60%;
-  min-height: 40vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
+.aboutpage-hero__content {
+  align-self: center;
+  padding: clamp(3rem, 7vw, 7rem);
 }
 
-.aboutpage-background-image {
-  position: absolute;
-  top: 0;
-  left: 0;
+.aboutpage-eyebrow {
+  color: #896e3b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.aboutpage-hero h1 {
+  margin: 0.8rem 0 1.2rem;
+  color: var(--color-charcoal);
+  font-size: clamp(3rem, 5vw, 5rem);
+}
+
+.aboutpage-hero__content p,
+.aboutpage-story__text p,
+.aboutpage-process__intro,
+.aboutpage-process__steps p {
+  color: var(--color-text-light);
+  line-height: 1.8;
+}
+
+.aboutpage-hero img {
   width: 100%;
   height: 100%;
-  background-image: url('../../resource/Sewing Machine.avif');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  z-index: 1;
+  max-height: 680px;
+  object-fit: cover;
 }
 
-
-.aboutpage-label {
-  position: relative;
-  z-index: 2;
-  font-size: 4rem;
-  font-weight: 800;
-  color: var(--color-charcoal);
-  text-align: center;
-  padding: 2rem;
-  margin: 0;
-  font-family: 'adobe-caslon-w01-smbd, serif';
-  border: 3px solid var(--color-white);
-  border-radius: 8px;
-  background-color: var(--color-white);
-}
-
-
-.aboutpage-content {
+.aboutpage-actions {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  margin-bottom: 0.5rem;
-  text-align: left;
-  margin-right: 20%;
-  margin-left: 20%;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
 }
 
-.aboutpage-title {
-  font-size: clamp(2rem, 4vw, 2.75rem);
-  font-weight: 800;
-  color: var(--color-charcoal);
-  margin-bottom: 3rem;
-  align-items: left;
+.aboutpage-button {
+  display: inline-block;
+  padding: 0.85rem 1.4rem;
+  background: #58371f;
+  color: white;
+  font-size: 0.85rem;
 }
 
-.aboutpage-description {
-  font-size: 0.8rem;
+.aboutpage-button:hover {
+  background: var(--color-gold-dark);
+}
+
+.aboutpage-text-link {
+  color: #58371f;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.aboutpage-story {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: clamp(2rem, 6vw, 6rem);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+}
+
+.aboutpage-story h2,
+.aboutpage-process h2 {
+  margin-top: 0.6rem;
   color: var(--color-charcoal);
-  margin-bottom: 2rem;
-  font-weight: 500;
-  line-height: 1.8;
-  text-align: left;
+  font-size: clamp(2.3rem, 4vw, 3.5rem);
+}
+
+.aboutpage-story__text p + p {
+  margin-top: 1.2rem;
+}
+
+.aboutpage-process {
+  padding: 5rem 2rem 6rem;
+  background: var(--color-cream);
+}
+
+.aboutpage-process__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.aboutpage-process__intro {
+  max-width: 680px;
+  margin-top: 1rem;
+}
+
+.aboutpage-process__steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aboutpage-process__steps li {
+  padding-top: 1.25rem;
+  border-top: 2px solid #b99b68;
+}
+
+.aboutpage-process__steps h3 {
+  margin-bottom: 0.6rem;
+  color: var(--color-charcoal);
+  font-size: 1.45rem;
+}
+
+.aboutpage-process__steps p {
+  font-size: 0.85rem;
 }
 
 @media (max-width: 900px) {
-  .aboutpage-grid {
+  .aboutpage-process__steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .aboutpage-hero,
+  .aboutpage-story {
     grid-template-columns: 1fr;
-    gap: 2.5rem;
   }
 
-  .aboutpage-content {
-    text-align: center;
+  .aboutpage-hero img {
+    height: 320px;
   }
 
+  .aboutpage-story {
+    padding: 4rem 1.5rem;
+  }
+
+  .aboutpage-process {
+    padding: 4rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutpage-process__steps {
+    grid-template-columns: 1fr;
+  }
 }

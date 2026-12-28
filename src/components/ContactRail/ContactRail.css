@@ -1,0 +1,120 @@
+.contact-rail {
+  position: fixed;
+  z-index: 900;
+  top: 50%;
+  right: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.4rem;
+  border: 1px solid #e6ddd2;
+  border-radius: 2rem;
+  background: #f8f5f0;
+  box-shadow: 0 6px 22px rgba(58, 42, 30, 0.14);
+  transform: translateY(-50%);
+}
+
+.contact-rail__wechat {
+  position: relative;
+}
+
+.contact-rail__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #58371f;
+  cursor: pointer;
+}
+
+.contact-rail__item:hover,
+.contact-rail__item:focus-visible {
+  background: #ebe3d9;
+}
+
+.contact-rail__item:focus-visible {
+  outline: 2px solid #896e3b;
+  outline-offset: 1px;
+}
+
+.contact-rail__item img {
+  width: 21px;
+  height: 21px;
+  object-fit: contain;
+  filter: grayscale(1) brightness(0) saturate(100%) invert(19%) sepia(20%) saturate(1717%) hue-rotate(344deg) brightness(96%);
+}
+
+.contact-rail__rednote {
+  font-size: 0.62rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.contact-rail__whatsapp {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.contact-rail__popover {
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 0.75rem);
+  width: 200px;
+  padding: 0.75rem;
+  border: 1px solid #e6ddd2;
+  border-radius: 4px;
+  background: #f8f5f0;
+  box-shadow: 0 6px 22px rgba(58, 42, 30, 0.12);
+  color: var(--color-charcoal);
+  font-size: 0.8rem;
+  text-align: center;
+  transform: translateY(-50%);
+}
+
+.contact-rail__popover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: white;
+}
+
+.contact-rail__popover p {
+  margin-top: 0.5rem;
+}
+
+.contact-rail__popover--rednote {
+  width: 240px;
+}
+
+.contact-rail__rednote-qr {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: white;
+}
+
+.contact-rail__popover .contact-rail__rednote-qr img {
+  position: absolute;
+  top: -360.7%;
+  left: -232.1%;
+  width: 352.5%;
+  max-width: none;
+}
+
+@media (max-width: 600px) {
+  .contact-rail {
+    right: 0.35rem;
+    padding: 0.2rem;
+  }
+
+  .contact-rail__item {
+    width: 35px;
+    height: 38px;
+  }
+}

@@ -60,14 +60,12 @@ export function Bookpage() {
       };
 
       // Send email via EmailJS
-      const response = await emailjs.send(
+      await emailjs.send(
         import.meta.env.VITE_EMAILJS_SERVICE_ID,
         import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
         templateParams,
         import.meta.env.VITE_EMAILJS_PUBLIC_KEY
       );
-
-      console.log('Email sent successfully:', response);
 
       // Show success message
       setSubmitStatus('success');
@@ -85,16 +83,11 @@ export function Bookpage() {
       });
       setSelectedServices([]);
 
-      // Auto-hide success message after 5 seconds
-      setTimeout(() => setSubmitStatus(null), 5000);
-
     } catch (error) {
       console.error('Email sending failed:', error);
       setSubmitStatus('error');
       window.scrollTo({ top: 0, behavior: 'smooth' });
 
-      // Auto-hide error message after 5 seconds
-      setTimeout(() => setSubmitStatus(null), 5000);
     } finally {
       setIsSubmitting(false);
     }
@@ -156,27 +149,40 @@ export function Bookpage() {
   return (
     <div className="form-container">
       <div className="form-header">
-        <h2>{t('bookpage.title')}</h2>
+        <span className="booking-eyebrow">{t('bookpage.eyebrow')}</span>
+        <h1>{t('bookpage.title')}</h1>
+        <p>{t('bookpage.subtitle')}</p>
       </div>
+
+      <div className="booking-layout">
+        <aside className="booking-contact">
+          <h2>{t('bookpage.contactTitle')}</h2>
+          <p>{t('bookpage.contactDescription')}</p>
+          <a href="tel:+14374889449">437-488-9449</a>
+          <a href="mailto:info@unitexcurtain.com">info@unitexcurtain.com</a>
+          <a href="https://wa.me/14374889449" target="_blank" rel="noopener noreferrer">WhatsApp · 437-488-9449</a>
+        </aside>
+        <div className="booking-form-panel">
+          <p className="booking-required-note">{t('bookpage.requiredNote')}</p>
 
       {/* Success Message */}
       {submitStatus === 'success' && (
-        <div className="notification notification-success">
+        <div className="notification notification-success" role="status">
           <div className="notification-icon">✓</div>
           <div className="notification-content">
-            <h3>Booking Request Sent!</h3>
-            <p>Thank you for your interest. We'll contact you within 24 hours.</p>
+            <h3>{t('bookpage.successTitle')}</h3>
+            <p>{t('bookpage.successDescription')}</p>
           </div>
         </div>
       )}
 
       {/* Error Message */}
       {submitStatus === 'error' && (
-        <div className="notification notification-error">
+        <div className="notification notification-error" role="alert">
           <div className="notification-icon">✕</div>
           <div className="notification-content">
-            <h3>Oops! Something went wrong</h3>
-            <p>Please try again or contact us directly at info@unitex.com</p>
+            <h3>{t('bookpage.errorTitle')}</h3>
+            <p>{t('bookpage.errorDescription')}</p>
           </div>
         </div>
       )}
@@ -195,7 +201,7 @@ export function Bookpage() {
                 value={formData.firstName}
                 onChange={handleChange}
                 placeholder=''
-                pattern="[a-zA-Z]{1,}"
+                autoComplete="given-name"
                 required
               />
               <span className="error-message" aria-live="polite">
@@ -214,7 +220,7 @@ export function Bookpage() {
                 value={formData.lastName}
                 onChange={handleChange}
                 placeholder=''
-                pattern="[a-zA-Z]{1,}"
+                autoComplete="family-name"
                 required
               />
               <span className="error-message" aria-live="polite">
@@ -236,7 +242,7 @@ export function Bookpage() {
                 onChange={handleChange}
                 required
                 placeholder={t('bookpage.placeholders.email')}
-                pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+                autoComplete="email"
               />
               <span className="error-message" aria-live="polite">
                 {t('bookpage.errors.email')}
@@ -245,12 +251,13 @@ export function Bookpage() {
 
             <div className="form-group">
               <label htmlFor="phone">
-                {t('bookpage.form.phone')}
+                {t('bookpage.form.phone')} <span className="required">*</span>
               </label>
               <input
                 type="tel"
                 id="phone"
                 name="phone"
+                autoComplete="tel"
                 value={formData.phone}
                 onChange={handleChange}
                 placeholder=''
@@ -267,6 +274,7 @@ export function Bookpage() {
                 type="text"
                 id="address"
                 name="address"
+                autoComplete="street-address"
                 value={formData.address}
                 onChange={handleChange}
                 placeholder=''
@@ -284,10 +292,10 @@ export function Bookpage() {
 
           <div className="form-row">
             <div className="form-group full-width">
-              <label htmlFor='products'>
-                {t('bookpage.form.products')}<span className="required">*</span>
-              </label>
-              <div className="checkbox-grid">
+              <span className="booking-group-label" id="products-label">
+                {t('bookpage.form.products')}
+              </span>
+              <div className="checkbox-grid" role="group" aria-labelledby="products-label">
                 {products.map((product) => (
                   <div key={product.id} className="checkbox-card">
                     <input
@@ -320,6 +328,8 @@ export function Bookpage() {
               </label>
               <input
                 type="number"
+                min="1"
+                step="1"
                 id="numberwindows"
                 name="numberwindows"
                 value={formData.numberwindows}
@@ -346,25 +356,23 @@ export function Bookpage() {
                 {t('bookpage.hints.notes')}
               </div>
             </div>
-            <div className="form-row">
-              <div className="form-group">
-                <div className="form-actions">
-                  <button type="submit" className="submit-btn" disabled={isSubmitting}>
-                    {isSubmitting ? (
-                      <>
-                        <span className="spinner"></span>
-                        Sending...
-                      </>
-                    ) : (
-                      t('bookpage.form.submit')
-                    )}
-                  </button>
-                </div>
-              </div>
-            </div>
+          </div>
+          <div className="form-actions">
+            <button type="submit" className="submit-btn" disabled={isSubmitting}>
+              {isSubmitting ? (
+                <>
+                  <span className="spinner"></span>
+                  {t('bookpage.sending')}
+                </>
+              ) : (
+                t('bookpage.form.submit')
+              )}
+            </button>
           </div>
         </fieldset>
       </form>
+        </div>
+      </div>
     </div>
 
   );

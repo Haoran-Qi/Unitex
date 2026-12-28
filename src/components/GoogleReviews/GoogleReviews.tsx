@@ -131,7 +131,6 @@ export function GoogleReviews() {
             rel="noopener noreferrer"
           >
             {t('googleReviews.writeReview')}
-            <span aria-hidden="true">↗</span>
           </a>
         </header>
 

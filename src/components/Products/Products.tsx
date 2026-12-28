@@ -1,8 +1,10 @@
 import { useTranslation } from 'react-i18next'
+import { Link } from 'react-router-dom'
 import './Products.css'
-import draperyImg from '../../resource/_Ma_show.jpeg'
-import sheerImg from '../../resource/S-fold_sheer.jpeg'
-import shadesImg from '../../resource/Roma.jpeg'
+import draperyImg from '../../resource/Unitex/Product-Drapery.png'
+import sheerImg from '../../resource/Unitex/Product-Sheer.png'
+import romanImg from '../../resource/Unitex/Product-Roman.png'
+import honeycombImg from '../../resource/Unitex/Product-Honeycomb.png'
 import blindsImg from '../../resource/_Zeba_show1.jpeg'
 
 export function Products() {
@@ -10,57 +12,52 @@ export function Products() {
 
   const products = [
     {
-      id: 1,
-      titleKey: 'products.items.drapery.title',
-      descriptionKey: 'products.items.drapery.description',
+      id: 'drapery',
       image: draperyImg,
     },
     {
-      id: 2,
-      titleKey: 'products.items.sheer.title',
-      descriptionKey: 'products.items.sheer.description',
+      id: 'sheer',
       image: sheerImg,
     },
     {
-      id: 3,
-      titleKey: 'products.items.shades.title',
-      descriptionKey: 'products.items.shades.description',
-      image: shadesImg,
+      id: 'roman',
+      image: romanImg,
     },
     {
-      id: 4,
-      titleKey: 'products.items.blinds.title',
-      descriptionKey: 'products.items.blinds.description',
+      id: 'blinds',
       image: blindsImg,
     },
+    { id: 'honeycomb', image: honeycombImg },
   ]
 
   return (
-    <section className="products">
+    <section id="products" className="products">
       <div className="container">
         <div className="section-header">
           <span className="section-label">{t('products.label')}</span>
           <h2 className="section-title">{t('products.title')}</h2>
-          <p className="section-subtitle">{t('products.subtitle')}</p>
+          <p className="section-subtitle">{t('productDetails.subtitle')}</p>
         </div>
 
         <div className="products-grid">
           {products.map((product, index) => (
             <article
               key={product.id}
+              id={product.id}
               className="product-card"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              <div className="product-image">
+              <Link className={`product-image product-image--${product.id}`} to={`/products/${product.id}`} tabIndex={-1} aria-hidden="true">
                 <img
                   src={product.image}
-                  alt={t(product.titleKey)}
-                  className={product.id === 2 ? 'flipped' : ''}
+                  alt={t(`productDetails.items.${product.id}.title`)}
+                  loading="lazy"
                 />
-              </div>
+              </Link>
               <div className="product-content">
-                <h3 className="product-title">{t(product.titleKey)}</h3>
-                <p className="product-description">{t(product.descriptionKey)}</p>
+                <h3 className="product-title">{t(`productDetails.items.${product.id}.title`)}</h3>
+                <p className="product-description">{t(`productDetails.items.${product.id}.intro`)}</p>
+                <Link className="product-card-link" to={`/products/${product.id}`}>{t('productDetails.explore')} →</Link>
               </div>
             </article>
           ))}
