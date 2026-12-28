@@ -20,6 +20,8 @@
       "zebra2": "Zebra Blinds 2"
     },
     "nav": {
+      "product": "Product",
+      "location": "Location",
       "previous": "Previous images",
       "next": "Next images",
       "goToSlide": "Go to slide"
@@ -49,7 +51,10 @@
   },
   "header": {
     "banner": "Free In-Home Measurement & Design in the Greater Toronto Area! Book Now!",
+    "search": { "placeholder": "Search", "label": "Search the website", "noResults": "No matching pages", "language": "Select language" },
     "nav": {
+      "product": "Product",
+      "location": "Location",
       "home": "Home",
       "sheer": "Sheer",
       "drapery": "Drapery",
@@ -89,6 +94,104 @@
       "blinds": {
         "title": "Zebra & Vertical Blinds",
         "description": "We offer custom Zebra and vertical blinds—designed for precise light control with a clean, modern finish."
+      }
+    }
+  },
+  "contactRail": {
+    "label": "Contact options",
+    "wechat": "Show WeChat contact",
+    "wechatQr": "WeChat QR code for Unitexdesign",
+    "rednote": "Show Xiaohongshu profile",
+    "rednoteQr": "Unitex Design Xiaohongshu profile and QR code",
+    "rednoteId": "Xiaohongshu ID",
+    "email": "Email Unitex",
+    "phone": "Call Unitex"
+  },
+  "home": {
+    "smartLabel": "Motorized window treatments",
+    "smartTitle": "A more connected way to enjoy your space.",
+    "smartDescription": "Explore smart motorized curtains and blinds that can connect with your home's devices and routines.",
+    "smartLink": "Explore motorization",
+    "smartImageAlt": "A living room with custom window treatments",
+    "storyLabel": "About Unitex",
+    "storyTitle": "Made personal, from the first conversation.",
+    "storyDescription": "Rooted in a family tradition of textiles, Unitex brings design guidance and made-to-measure window treatments to homes across the Greater Toronto Area.",
+    "storyLink": "Our story and process",
+    "consultTitle": "Let's create a space that feels like home.",
+    "consultDescription": "Tell us about your windows and we'll help you explore the possibilities.",
+    "consultButton": "Book a consultation"
+  },
+  "motorizedPage": {
+    "label": "Smart window treatments",
+    "title": "Smarter control for the way you live.",
+    "intro": "Bring your curtains and blinds into your smart home with motorized window treatments designed for everyday convenience.",
+    "book": "Book a consultation",
+    "imageAlt": "A living room with floor-to-ceiling sheer curtains",
+    "connectLabel": "Connected living",
+    "connectTitle": "Make your windows part of your smart home.",
+    "connectIntro": "Explore motorized curtains and blinds that can connect with the smart-home devices and routines you already use.",
+    "platformsLabel": "Smart-home platforms",
+    "compatibility": "Compatibility and available controls depend on the motor and connected equipment selected. Our team can help confirm the right setup for your home.",
+    "features": {
+      "voice": { "title": "Voice control", "description": "Use a compatible voice assistant to open or close your window treatments without reaching for a switch." },
+      "app": { "title": "Control from your device", "description": "With a compatible system, adjust your window treatments from a connected smart-home app." },
+      "routines": { "title": "Everyday routines", "description": "With compatible controls, include your curtains or blinds in schedules and smart-home scenes." }
+    },
+    "consultTitle": "Find the right setup for your home.",
+    "consultDescription": "Tell us about your windows and the devices you use. We can help you explore motor, power and control options for your space."
+  },
+  "locationPage": {
+    "label": "Richmond Hill · Greater Toronto Area",
+    "title": "Visit Unitex",
+    "description": "Visit our showroom or book a consultation to explore curtains, blinds and shades for your space.",
+    "showroom": "Our Showroom",
+    "directions": "Get directions",
+    "book": "Book a consultation",
+    "mapTitle": "Map of the Unitex showroom"
+  },
+  "productDetails": {
+    "categories": "Product Categories",
+    "subtitle": "Explore window treatments for every room.",
+    "back": "← All products",
+    "book": "Book a consultation",
+    "discuss": "Discuss your project",
+    "explore": "Explore",
+    "items": {
+      "sheer": {
+        "title": "Sheer Curtains",
+        "intro": "Bring softness and filtered daylight into your space with custom sheer curtains.",
+        "heading": "Soft light, thoughtfully tailored",
+        "details": "Sheer fabrics offer a light, airy finish on their own or can be paired with drapery for added privacy. Explore fabric textures, colours and pleat styles during your consultation."
+      },
+      "drapery": {
+        "title": "Custom Drapery",
+        "intro": "Create a tailored finish with drapery made for your windows and your space.",
+        "heading": "Made to suit your room",
+        "details": "Choose from fabrics, colours and pleat styles to complement your interior. Discuss light control, lining and hardware with our team to find the right combination for your room."
+      },
+      "blinds": {
+        "title": "Blinds & Shades",
+        "intro": "Explore zebra, roller and vertical styles for a clean look and flexible light control.",
+        "heading": "Simple, versatile window coverings",
+        "details": "Different fabrics and operating styles can help balance daylight and privacy. We can help you compare options and select a treatment suited to your windows."
+      },
+      "roman": {
+        "title": "Roman Shades",
+        "intro": "Combine the softness of fabric with a streamlined window treatment.",
+        "heading": "A tailored fabric finish",
+        "details": "Roman shades fold neatly when raised and create a smooth fabric feature when lowered. Explore colours and materials that work with your room and its light."
+      },
+      "honeycomb": {
+        "title": "Honeycomb Shades",
+        "intro": "Discover a streamlined shade with a distinctive cellular structure.",
+        "heading": "Light control for everyday living",
+        "details": "Honeycomb shades offer a tidy profile and cellular construction that can help insulate a window. Ask about colours and light-filtering options for your space."
+      },
+      "motorized": {
+        "title": "Motorized Window Treatments",
+        "intro": "Make opening and closing your window treatments more convenient with motorized operation.",
+        "heading": "Control designed around your home",
+        "details": "Discuss motorization for your curtains or blinds, along with power and control options. Our team can help you explore compatible smart-home integrations for your project."
       }
     }
   },
@@ -152,7 +255,17 @@
     "cta_button": "SEE OUR SERVICES"
   },
   "bookpage": {
-    "title": "Consultation Today",
+    "eyebrow": "Book Online",
+    "title": "Let's bring your windows to life.",
+    "subtitle": "Tell us about your space and the window treatments you have in mind. Our team will contact you to discuss your consultation.",
+    "contactTitle": "Prefer to get in touch?",
+    "contactDescription": "Reach our team by phone, email or WhatsApp.",
+    "requiredNote": "* Required fields",
+    "successTitle": "Your request has been sent",
+    "successDescription": "Thank you for contacting Unitex. Our team will be in touch.",
+    "errorTitle": "We couldn't send your request",
+    "errorDescription": "Please try again or email us at info@unitexcurtain.com.",
+    "sending": "Sending…",
     "form": {
       "firstName": "First Name",
       "lastName": "Last Name",
@@ -160,9 +273,9 @@
       "phone": "Phone",
       "address": "Address",
       "products": "What product(s) are you considering?",
-      "numberWindows": "What is the approx number of the windows?",
+      "numberWindows": "Approximate number of windows",
       "notes": "Additional Notes",
-      "submit": "Submit"
+      "submit": "Send consultation request"
     },
     "placeholders": {
       "email": "your@email.com",
@@ -177,7 +290,7 @@
     },
     "hints": {
       "address": "Street Address, City, Province, Postal Code",
-      "products": "Our blinds offer a motorized option, are compatible with smart home systems like HomeKit, Alexa, and Google Assistant, and feature solar charging for energy efficiency.",
+      "products": "Select any options you're considering.",
       "notes": "Any other details about the window or custom features that you would like to add."
     },
     "products": {
@@ -223,6 +336,25 @@
   },
   "aboutpage": {
     "label": "About Us",
+    "headline": "A thoughtful approach to every window.",
+    "intro": "We bring together textile experience, personal design guidance and custom window treatments for homes across the Greater Toronto Area.",
+    "book": "Book a consultation",
+    "visit": "Visit our showroom",
+    "imageAlt": "Sewing machine used in textile work",
+    "storyLabel": "Our Story",
+    "storyTitle": "A family tradition in textiles",
+    "process": {
+      "label": "One Clear Process",
+      "title": "From your first idea to the finished installation.",
+      "intro": "We guide you through each stage of creating window treatments for your space.",
+      "steps": {
+        "consultation": { "title": "Consultation", "description": "Tell us about your windows, your space and what you need." },
+        "design": { "title": "Design & Samples", "description": "Explore fabrics, colours and styles with guidance from our team." },
+        "measurement": { "title": "Measurement", "description": "We measure your windows and review the details needed for your order." },
+        "production": { "title": "Custom Production", "description": "Once the details are confirmed, your window treatments are made to your specifications." },
+        "installation": { "title": "Delivery & Installation", "description": "We arrange delivery or installation so you can enjoy your finished space." }
+      }
+    },
     "title": "The Full Story",
     "description1": "Unitex is a Toronto-based curtain and textile brand with a rich legacy rooted in craftsmanship and care.",
     "description2": "Our story began in 1970, when our family opened its first textile training school—mentoring over 100 fabric professionals and laying the foundation for decades of expertise. In 1996, we transitioned into the window coverings industry, bringing our knowledge directly into homes through custom, made-to-measure solutions.",
@@ -230,15 +362,13 @@
     "description4": "With nearly 30 years of experience and over 1,000 happy clients, we take pride in offering thoughtful service—from free on-site consultations to precise installation. At Unitex, we believe everyone deserves beautiful, sustainable design tailored to their space."
   },
   "footer": {
+    "navigation": "Navigation",
+    "visit": "Plan your project",
+    "visitDescription": "Tell us about your windows and explore the right options for your space.",
+    "book": "Request a consultation",
     "tagline": "Transform your space with Unitex—custom curtains that combine timeless design, expert craftsmanship, and everyday comfort. From free measurement to final installation, we make the process simple, personal, and beautiful.",
     "company": "Company",
     "contact_info": "Contact Info",
-    "hours": "Business Hours",
-    "schedule": {
-      "mondayTuesday": { "days": "Monday–Tuesday", "hours": "Closed" },
-      "wednesdaySaturday": { "days": "Wednesday–Saturday", "hours": "12–5 p.m." },
-      "sunday": { "days": "Sunday", "hours": "Closed" }
-    },
     "address": "370 Hwy 7 unit 105c, Richmond Hill, ON L4B 0C4",
     "copyright": "© 2025 by Unitex Curtain Studio. All rights reserved."
   },

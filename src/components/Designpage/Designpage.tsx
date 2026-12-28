@@ -40,7 +40,7 @@ export function Designpage() {
                             <p>{t('designpage.service3.description2')}</p>
                         </div>
 
-                        <div className="designpage-item">
+                        <div id="motorized" className="designpage-item">
                             <h3><span className="service-number">4 | </span>{t('designpage.service4.title').replace('4 | ', '')}</h3>
                             <p>{t('designpage.service4.description1')}</p>
                         </div>

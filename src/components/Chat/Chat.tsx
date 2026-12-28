@@ -37,7 +37,7 @@ export function Chat() {
                                 Phone
                             </p>
                             <p className="chat-info-detail">
-                                647-897-0424
+                                437-488-9449
                             </p>
                         </div>
 

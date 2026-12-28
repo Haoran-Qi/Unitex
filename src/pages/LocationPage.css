@@ -1,0 +1,196 @@
+.location-page {
+  padding-top: 120px;
+}
+
+.location-page .google-reviews {
+  padding: 2rem 2rem 1.5rem;
+}
+
+.location-page .google-reviews__header {
+  padding: 0 0 1.25rem;
+}
+
+.location-page .google-reviews__carousel {
+  padding-top: 1.25rem;
+}
+
+.location-page .google-review {
+  height: 280px;
+  min-height: 280px;
+  background: #faf8f5;
+}
+
+.location-page .google-review__photo-gallery {
+  height: 280px;
+  min-height: 280px;
+}
+
+.location-page .google-review__content {
+  padding: 1.5rem clamp(1.5rem, 3vw, 3rem);
+}
+
+.location-page .google-review__text {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  -webkit-line-clamp: 5;
+}
+
+.location-page .google-review--status {
+  height: auto;
+  min-height: 150px;
+}
+
+.location-visit {
+  background: var(--color-cream);
+  padding: 2.5rem 2rem 4rem;
+}
+
+.location-visit__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.location-visit__heading {
+  display: grid;
+  grid-template-columns: 1fr minmax(250px, 0.8fr);
+  align-items: end;
+  column-gap: 2rem;
+  margin-bottom: 1.75rem;
+}
+
+.location-visit__heading span {
+  grid-column: 1 / -1;
+  color: #896e3b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.location-visit__heading h1 {
+  margin: 0.4rem 0 0;
+  color: var(--color-charcoal);
+  font-size: clamp(3rem, 5vw, 4.5rem);
+}
+
+.location-visit__heading p {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.location-visit__grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.8fr) minmax(0, 1.2fr);
+  background: white;
+  box-shadow: 0 12px 36px rgba(69, 47, 29, 0.06);
+}
+
+.location-visit__details {
+  padding: clamp(2rem, 4vw, 3.5rem);
+}
+
+.location-visit__details h2 {
+  margin-bottom: 0.5rem;
+  color: var(--color-charcoal);
+  font-size: 2.2rem;
+}
+
+.location-visit__address {
+  max-width: 300px;
+  color: var(--color-charcoal-light);
+}
+
+.location-visit__directions {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: #58371f;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.location-visit__contact {
+  margin-top: 2rem;
+}
+
+.location-visit__details h3 {
+  margin-bottom: 0.65rem;
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.location-visit__contact a,
+.location-visit__contact p {
+  display: block;
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.location-visit__book {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.85rem 1.3rem;
+  background: #58371f;
+  color: white;
+  font-size: 0.85rem;
+}
+
+.location-visit__book:hover {
+  background: var(--color-gold-dark);
+}
+
+.location-visit__map {
+  width: 100%;
+  height: 100%;
+  min-height: 440px;
+  border: 0;
+}
+
+@media (max-width: 720px) {
+  .location-page .google-reviews {
+    padding: 1.5rem 1rem 1.25rem;
+  }
+
+  .location-page .google-review {
+    height: auto;
+    min-height: 0;
+    grid-template-columns: 1fr;
+    grid-template-rows: 250px auto;
+  }
+
+  .location-page .google-review__photo-gallery {
+    height: 250px;
+    min-height: 250px;
+  }
+
+  .location-page .google-review__content {
+    padding: 1.25rem 1.25rem 3.5rem;
+  }
+
+  .location-page .google-review--status {
+    min-height: 150px;
+  }
+
+  .location-visit {
+    padding: 2rem 1rem 3rem;
+  }
+
+  .location-visit__heading {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .location-visit__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .location-visit__map {
+    min-height: 330px;
+  }
+}

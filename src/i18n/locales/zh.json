@@ -20,6 +20,8 @@
       "zebra2": "斑马帘2"
     },
     "nav": {
+      "product": "产品",
+      "location": "门店位置",
       "previous": "上一张",
       "next": "下一张",
       "goToSlide": "跳转到幻灯片"
@@ -49,7 +51,10 @@
   },
   "header": {
     "banner": "大多伦多地区免费上门测量与设计！立即预约！",
+    "search": { "placeholder": "搜索", "label": "搜索网站", "noResults": "没有找到相关页面", "language": "选择语言" },
     "nav": {
+      "product": "产品",
+      "location": "门店位置",
       "home": "首页",
       "sheer": "纱帘",
       "drapery": "布艺窗帘",
@@ -89,6 +94,104 @@
       "blinds": {
         "title": "斑马帘 & 垂直帘",
         "description": "我们提供定制斑马帘和垂直帘——精准控光，现代简洁。"
+      }
+    }
+  },
+  "contactRail": {
+    "label": "联系方式",
+    "wechat": "查看微信联系方式",
+    "wechatQr": "Unitexdesign 的微信二维码",
+    "rednote": "查看小红书账号",
+    "rednoteQr": "Unitex Design 优纺窗帘的小红书账号及二维码",
+    "rednoteId": "小红书号",
+    "email": "发送电子邮件",
+    "phone": "拨打电话"
+  },
+  "home": {
+    "smartLabel": "智能电动窗饰",
+    "smartTitle": "让空间与智能生活自然连接。",
+    "smartDescription": "探索可与家中智能设备和日常场景连接的电动窗帘与百叶帘。",
+    "smartLink": "了解智能电动窗饰",
+    "smartImageAlt": "装有定制窗饰的客厅",
+    "storyLabel": "关于 Unitex",
+    "storyTitle": "从第一次沟通开始，用心定制。",
+    "storyDescription": "Unitex 源于家族纺织传统，为大多伦多地区的家庭提供设计建议和量身定制的窗饰。",
+    "storyLink": "了解我们的故事与流程",
+    "consultTitle": "一起打造您喜爱的家。",
+    "consultDescription": "告诉我们您的窗户需求，我们将协助您探索适合空间的选择。",
+    "consultButton": "预约咨询"
+  },
+  "motorizedPage": {
+    "label": "智能电动窗饰",
+    "title": "让窗帘融入您的智能生活。",
+    "intro": "通过智能电机，将窗帘和百叶帘连接到您的智能家居，让日常操作更加便捷。",
+    "book": "预约咨询",
+    "imageAlt": "落地纱帘装饰的客厅",
+    "connectLabel": "智能互联",
+    "connectTitle": "让窗户成为智能家居的一部分。",
+    "connectIntro": "了解电动窗帘和百叶帘如何与您日常使用的智能设备及家居场景连接。",
+    "platformsLabel": "智能家居平台",
+    "compatibility": "兼容性和可用的控制方式取决于所选电机及连接设备。我们的团队可协助确认适合您家的方案。",
+    "features": {
+      "voice": { "title": "语音控制", "description": "通过兼容的语音助手控制窗帘开合，无需走到开关旁。" },
+      "app": { "title": "设备控制", "description": "使用兼容的智能家居系统，可通过连接的应用程序调节窗饰。" },
+      "routines": { "title": "日常场景", "description": "通过兼容的控制系统，将窗帘或百叶帘加入定时计划和智能家居场景。" }
+    },
+    "consultTitle": "找到适合您家的方案。",
+    "consultDescription": "告诉我们您的窗户情况和使用的智能设备，我们会协助您了解适合空间的电机、电源和控制选项。"
+  },
+  "locationPage": {
+    "label": "列治文山 · 大多伦多地区",
+    "title": "欢迎莅临 Unitex",
+    "description": "欢迎参观展厅或预约咨询，为您的空间挑选窗帘和窗饰。",
+    "showroom": "我们的展厅",
+    "directions": "查看路线",
+    "book": "预约咨询",
+    "mapTitle": "Unitex 展厅地图"
+  },
+  "productDetails": {
+    "categories": "产品分类",
+    "subtitle": "探索适合每个空间的窗帘选择。",
+    "back": "← 所有产品",
+    "book": "预约咨询",
+    "discuss": "咨询您的项目",
+    "explore": "了解详情",
+    "items": {
+      "sheer": {
+        "title": "纱帘",
+        "intro": "定制纱帘柔化自然光，为空间增添轻盈感。",
+        "heading": "柔和采光，精致剪裁",
+        "details": "纱帘可单独使用，营造通透氛围，也可与布帘搭配，增加隐私。欢迎在咨询时比较面料质感、颜色和褶皱款式。"
+      },
+      "drapery": {
+        "title": "定制布帘",
+        "intro": "根据窗户尺寸和室内风格，打造贴合空间的布艺窗帘。",
+        "heading": "为您的空间量身搭配",
+        "details": "选择与室内风格相协调的面料、颜色和褶皱款式。我们的团队可以与您讨论遮光需求、衬布和轨道等配件。"
+      },
+      "blinds": {
+        "title": "百叶帘与卷帘",
+        "intro": "探索斑马帘、卷帘和垂直帘，灵活调节室内光线。",
+        "heading": "简洁实用的窗饰选择",
+        "details": "不同面料和操作方式可帮助平衡采光与隐私。我们可以协助比较不同款式，为您的窗户选择合适的产品。"
+      },
+      "roman": {
+        "title": "罗马帘",
+        "intro": "以简洁的造型呈现柔和的布艺质感。",
+        "heading": "整洁柔和的布艺效果",
+        "details": "罗马帘升起时整齐折叠，放下时呈现平整的面料效果。可根据空间风格和采光需求选择颜色与材质。"
+      },
+      "honeycomb": {
+        "title": "蜂窝帘",
+        "intro": "探索具有蜂窝结构的简洁窗帘。",
+        "heading": "适合日常生活的光线控制",
+        "details": "蜂窝帘外形整洁，蜂窝结构有助于窗户隔热。欢迎咨询适合您空间的颜色及透光选择。"
+      },
+      "motorized": {
+        "title": "智能电动窗帘",
+        "intro": "通过电动操作，让窗帘的开合更加便捷。",
+        "heading": "根据您的家选择控制方式",
+        "details": "欢迎咨询窗帘或百叶帘的电动选项，以及电源和控制方式。我们的团队可以协助了解适用于您项目的智能家居连接方案。"
       }
     }
   },
@@ -152,7 +255,17 @@
     "cta_button": "查看我们的服务"
   },
   "bookpage": {
-    "title": "立即预约咨询",
+    "eyebrow": "在线预约",
+    "title": "让我们一起打造理想窗饰。",
+    "subtitle": "告诉我们您的空间和想要的窗饰，我们的团队会与您联系，讨论咨询安排。",
+    "contactTitle": "想直接联系我们？",
+    "contactDescription": "您可以通过电话、邮件或 WhatsApp 联系我们。",
+    "requiredNote": "* 为必填项",
+    "successTitle": "预约申请已发送",
+    "successDescription": "感谢您联系 Unitex，我们的团队会与您联系。",
+    "errorTitle": "预约申请未能发送",
+    "errorDescription": "请重试，或发送邮件至 info@unitexcurtain.com 联系我们。",
+    "sending": "正在发送…",
     "form": {
       "firstName": "名",
       "lastName": "姓",
@@ -160,9 +273,9 @@
       "phone": "电话",
       "address": "地址",
       "products": "您考虑哪些产品？",
-      "numberWindows": "大约有多少扇窗户？",
+      "numberWindows": "窗户的大约数量",
       "notes": "附加说明",
-      "submit": "提交"
+      "submit": "发送咨询申请"
     },
     "placeholders": {
       "email": "your@email.com",
@@ -177,7 +290,7 @@
     },
     "hints": {
       "address": "街道地址、城市、省份、邮政编码",
-      "products": "我们的百叶窗提供电动选项，兼容HomeKit、Alexa和Google Assistant等智能家居系统，并配备太阳能充电功能以提高能效。",
+      "products": "请选择您正在考虑的产品，可多选。",
       "notes": "关于窗户或您想添加的定制功能的任何其他详细信息。"
     },
     "products": {
@@ -223,6 +336,25 @@
   },
   "aboutpage": {
     "label": "关于我们",
+    "headline": "用心设计每一扇窗。",
+    "intro": "我们将纺织经验、个性化设计建议和定制窗饰结合起来，为大多伦多地区的家庭打造舒适空间。",
+    "book": "预约咨询",
+    "visit": "参观我们的展厅",
+    "imageAlt": "纺织工作中使用的缝纫机",
+    "storyLabel": "我们的故事",
+    "storyTitle": "传承家族纺织工艺",
+    "process": {
+      "label": "清晰的服务流程",
+      "title": "从最初的想法，到完成安装。",
+      "intro": "我们陪伴您完成每个环节，为您的空间打造合适的窗饰。",
+      "steps": {
+        "consultation": { "title": "初步咨询", "description": "与我们分享您的窗户、空间和需求。" },
+        "design": { "title": "设计与样品", "description": "在团队的协助下，比较面料、颜色和款式。" },
+        "measurement": { "title": "上门测量", "description": "我们测量窗户，并核对订单所需的细节。" },
+        "production": { "title": "定制制作", "description": "确认细节后，按照您的规格制作窗饰。" },
+        "installation": { "title": "配送与安装", "description": "我们安排配送或安装，让您享受焕然一新的空间。" }
+      }
+    },
     "title": "完整故事",
     "description1": "Unitex是一家总部位于多伦多的窗帘和纺织品牌，拥有深厚的工艺传统和关怀精神。",
     "description2": "我们的故事始于1970年，当时我们的家族开设了第一所纺织培训学校——培养了100多名面料专业人士，为数十年的专业知识奠定了基础。1996年，我们转型进入窗饰行业，通过定制的量身定制解决方案，将我们的知识直接带入家庭。",
@@ -230,15 +362,13 @@
     "description4": "凭借近30年的经验和1000多位满意客户，我们以提供周到的服务为荣——从免费上门咨询到精确安装。在Unitex，我们相信每个人都应该拥有为其空间量身定制的美丽、可持续的设计。"
   },
   "footer": {
+    "navigation": "网站导航",
+    "visit": "开始您的窗饰计划",
+    "visitDescription": "告诉我们您的窗户需求，一起探索适合空间的窗饰方案。",
+    "book": "预约咨询",
     "tagline": "用Unitex改变您的空间——定制窗帘融合经典设计、精湛工艺与日常舒适。从免费测量到最终安装，我们让整个过程简单、贴心、美好。",
     "company": "公司",
     "contact_info": "联系方式",
-    "hours": "营业时间",
-    "schedule": {
-      "mondayTuesday": { "days": "星期一–星期二", "hours": "休息" },
-      "wednesdaySaturday": { "days": "星期三–星期六", "hours": "中午12点–下午5点" },
-      "sunday": { "days": "星期日", "hours": "休息" }
-    },
     "address": "370 Hwy 7 unit 105c, Richmond Hill, ON L4B 0C4",
     "copyright": "© 2025 Unitex窗帘工作室。版权所有。"
   },

@@ -443,3 +443,225 @@
     font-size: 1rem;
   }
 }
+
+/* Booking page layout */
+.form-container {
+  max-width: 1200px;
+  margin: 120px auto 0;
+  padding: 4rem 2rem 6rem;
+}
+
+.form-header {
+  max-width: 780px;
+  margin: 0 0 3rem;
+  padding: 0;
+  text-align: left;
+}
+
+.booking-eyebrow {
+  color: #896e3b;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.form-header h1 {
+  margin: 0.7rem 0 1rem;
+  color: var(--color-charcoal);
+  font-size: clamp(3rem, 5vw, 4.5rem);
+}
+
+.form-header p {
+  max-width: 680px;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.7fr) minmax(0, 1.8fr);
+  align-items: start;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.booking-contact {
+  padding: 1.75rem;
+  background: var(--color-cream);
+}
+
+.booking-contact h2 {
+  color: var(--color-charcoal);
+  font-size: 1.8rem;
+}
+
+.booking-contact p {
+  margin: 0.8rem 0 1.4rem;
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.booking-contact a {
+  display: block;
+  margin-top: 0.7rem;
+  color: #58371f;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.booking-contact a:hover {
+  text-decoration: underline;
+}
+
+.booking-form-panel {
+  min-width: 0;
+}
+
+.booking-required-note {
+  margin-bottom: 1.5rem;
+  color: var(--color-text-light);
+  font-size: 0.8rem;
+}
+
+.form-container .form-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-container .form-group label,
+.booking-group-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--color-charcoal);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.form-container .form-group input:not([type='checkbox']),
+.form-container .form-group textarea {
+  min-width: 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid #d9d3ca;
+  border-radius: 2px;
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.form-container .form-group input:focus,
+.form-container .form-group textarea:focus {
+  border-color: #896e3b;
+  box-shadow: 0 0 0 3px rgba(137, 110, 59, 0.15);
+}
+
+.form-container .checkbox-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-bottom: 0.5rem;
+}
+
+.form-container .form-group .checkbox-label {
+  display: flex;
+  margin: 0;
+  padding: 0.9rem 2.75rem 0.9rem 1rem;
+  border: 1px solid #d9d3ca;
+  border-radius: 2px;
+}
+
+.form-container .checkbox-label:hover {
+  transform: none;
+  border-color: #896e3b;
+  box-shadow: none;
+}
+
+.form-container .checkbox-input:checked + .checkbox-label {
+  border-color: #896e3b;
+  background: var(--color-cream);
+}
+
+.form-container .checkbox-input:focus-visible + .checkbox-label {
+  outline: 3px solid #896e3b;
+  outline-offset: 2px;
+}
+
+.form-container .checkbox-label .custom-checkbox {
+  top: 50%;
+  right: 1rem;
+  width: 20px;
+  height: 20px;
+  border-radius: 2px;
+  transform: translateY(-50%);
+}
+
+.form-container .checkbox-input:checked + .checkbox-label .custom-checkbox {
+  border-color: #58371f;
+  background: #58371f;
+}
+
+.form-container .checkbox-input:checked + .checkbox-label .custom-checkbox::after {
+  left: 6px;
+  top: 2px;
+}
+
+.form-container .checkbox-content {
+  padding-right: 0;
+}
+
+.form-container .checkbox-item-title {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.form-container .input-hint {
+  font-size: 0.8rem;
+}
+
+.form-container .form-actions {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  text-align: center;
+}
+
+.form-container .submit-btn {
+  min-height: 52px;
+  width: min(100%, 320px);
+  padding: 0.95rem 1.5rem;
+  border-radius: 2px;
+  background: #58371f;
+  box-shadow: none;
+  font-size: 0.9rem;
+}
+
+.form-container .submit-btn:hover {
+  transform: none;
+  background: var(--color-gold-dark);
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .form-container {
+    padding: 3rem 1.5rem 4rem;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form-container .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-container {
+    padding: 2.5rem 1rem 3rem;
+  }
+
+  .form-container .checkbox-grid {
+    grid-template-columns: 1fr;
+  }
+}

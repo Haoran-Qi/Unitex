@@ -4,6 +4,10 @@ import { Footer } from '../components/Footer/Footer'
 
 
 export function AboutPage() {
+  useEffect(() => {
+    window.scrollTo({ top: 0 })
+  }, [])
+
   return (
     <>
       <Header />
@@ -14,3 +18,4 @@ export function AboutPage() {
     </>
   )
 }
+import { useEffect } from 'react'
