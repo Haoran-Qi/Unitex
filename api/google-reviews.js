@@ -1,14 +1,13 @@
-const BUSINESS_QUERY =
-  'Unitex Design Curtains & Blinds, 370 Hwy 7 unit 105c, Richmond Hill, ON L4B 0C4, Canada'
+const PLACE_ID = 'ChIJAe2_xRIrK4gRieG4kj0Ow0s'
 
 const FIELD_MASK = [
-  'places.id',
-  'places.displayName',
-  'places.googleMapsUri',
-  'places.rating',
-  'places.userRatingCount',
-  'places.reviews',
-  'places.photos',
+  'id',
+  'displayName',
+  'googleMapsUri',
+  'rating',
+  'userRatingCount',
+  'reviews',
+  'photos',
 ].join(',')
 
 export default async function handler(request, response) {
@@ -28,19 +27,11 @@ export default async function handler(request, response) {
   const languageCode = requestedLanguage === 'zh-CN' ? 'zh-CN' : 'en'
 
   try {
-    const googleResponse = await fetch('https://places.googleapis.com/v1/places:searchText', {
-      method: 'POST',
+    const googleResponse = await fetch(`https://places.googleapis.com/v1/places/${PLACE_ID}?languageCode=${languageCode}&regionCode=CA`, {
       headers: {
-        'Content-Type': 'application/json',
         'X-Goog-Api-Key': apiKey,
         'X-Goog-FieldMask': FIELD_MASK,
       },
-      body: JSON.stringify({
-        textQuery: BUSINESS_QUERY,
-        languageCode,
-        regionCode: 'CA',
-        pageSize: 1,
-      }),
     })
 
     if (!googleResponse.ok) {
@@ -49,8 +40,7 @@ export default async function handler(request, response) {
       return response.status(502).json({ error: 'Unable to load Google reviews' })
     }
 
-    const result = await googleResponse.json()
-    const place = result.places?.[0]
+    const place = await googleResponse.json()
 
     if (!place) {
       return response.status(404).json({ error: 'Google business listing not found' })
