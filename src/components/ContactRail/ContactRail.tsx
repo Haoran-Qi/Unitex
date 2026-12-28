@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import wechatIcon from '../../resource/wechat.png'
 import wechatQr from '../../resource/图标/wechat.jpg'
@@ -11,16 +11,45 @@ export function ContactRail() {
   const { t } = useTranslation()
   const [showWechat, setShowWechat] = useState(false)
   const [showRednote, setShowRednote] = useState(false)
+  const railRef = useRef<HTMLElement>(null)
+
+  useEffect(() => {
+    if (!showWechat && !showRednote) return
+
+    const closeOnOutsidePress = (event: PointerEvent) => {
+      if (!railRef.current?.contains(event.target as Node)) {
+        setShowWechat(false)
+        setShowRednote(false)
+      }
+    }
+
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setShowWechat(false)
+        setShowRednote(false)
+      }
+    }
+
+    document.addEventListener('pointerdown', closeOnOutsidePress)
+    document.addEventListener('keydown', closeOnEscape)
+    return () => {
+      document.removeEventListener('pointerdown', closeOnOutsidePress)
+      document.removeEventListener('keydown', closeOnEscape)
+    }
+  }, [showWechat, showRednote])
 
   return (
-    <aside className="contact-rail" aria-label={t('contactRail.label')}>
+    <aside ref={railRef} className="contact-rail" aria-label={t('contactRail.label')}>
       <div className="contact-rail__wechat">
         <button
           type="button"
           className="contact-rail__item"
           aria-label={t('contactRail.wechat')}
           aria-expanded={showWechat}
-          onClick={() => setShowWechat(!showWechat)}
+          onClick={() => {
+            setShowWechat(!showWechat)
+            setShowRednote(false)
+          }}
           onBlur={(event) => {
             if (!event.currentTarget.parentElement?.contains(event.relatedTarget)) setShowWechat(false)
           }}
@@ -40,7 +69,10 @@ export function ContactRail() {
           className="contact-rail__item"
           aria-label={t('contactRail.rednote')}
           aria-expanded={showRednote}
-          onClick={() => setShowRednote(!showRednote)}
+          onClick={() => {
+            setShowRednote(!showRednote)
+            setShowWechat(false)
+          }}
           onBlur={(event) => {
             if (!event.currentTarget.parentElement?.contains(event.relatedTarget)) setShowRednote(false)
           }}
